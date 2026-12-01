@@ -12,6 +12,9 @@
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -53,7 +56,6 @@
         </p>
 
         <aside class="hero-note">
-          <!-- Nút chuyển slide trước -->
           <button class="note-arrow note-prev" id="note-prev" type="button" aria-label="Slide trước">
             &#8592;
           </button>
@@ -88,27 +90,22 @@
             <button class="note-dot" data-slide="2" aria-label="Slide 3" type="button"></button>
           </div>
         </aside>
-
-
-
-
         <div class="hero-actions">
           <a class="button button-dark" href="#contact">
             Kết nối với tôi<span class="cv-icon">↗</span>
           </a>
-          <a class="text-link button button-cv" href="files/Do-Minh-Dang-CV.pdf" download>
+          <a class="text-link button button-cv" href="assets/files/CV_DoMinhDang.pdf" download="CV_DoMinhDang.pdf">
             <span class="cv-icon">↓</span>
-            CV của tôi
+            Tải CV của tôi
           </a>
 
         </div>
 
 
       </div>
-
       <div class="hero-visual">
         <div class="hero-photo">
-          <img src="images/profile.jpg" alt="Đỗ Minh Đăng">
+          <img src="assets/images/profile.jpg" alt="Đỗ Minh Đăng">
         </div>
 
         <div class="photo-label">
@@ -119,19 +116,21 @@
 
     </section>
 
-
-
     <section class="section section-soft" id="about">
+      <div class="container">
+
+        <p class="container section-kicker">01 / ABOUT ME</p>
+      </div>
+
       <div class="container section-grid">
         <div>
-          <p class="section-kicker">01 / ABOUT ME</p>
           <h2>Công nghệ là nền tảng.<br><span class="heading-muted">Kinh doanh là hướng đi.</span></h2>
         </div>
         <div class="about-content">
           <p class="large-copy">Tôi tốt nghiệp chuyên ngành Kỹ thuật phần mềm tại Đại học Tôn Đức Thắng. Nền tảng CNTT
             giúp tôi tiếp cận sản phẩm công nghệ có hệ thống; trải nghiệm tư vấn và kinh doanh giúp tôi hiểu hơn về nhu
             cầu, hành vi và quá trình ra quyết định của khách hàng.</p>
-          <p>Tôi đang định hướng phát triển lâu dài trong lĩnh vực IT Sales / Tech Sales, đặc biệt quan tâm đến các giải
+          <p>Tôi có định hướng phát triển lâu dài trong lĩnh vực IT Sales / Tech Sales, đặc biệt quan tâm đến các giải
             pháp phần mềm, website, ứng dụng, SaaS và chuyển đổi số. Tôi sẵn sàng học hỏi sản phẩm mới, chủ động tìm
             kiếm cơ hội và không ngại thử thách để cải thiện năng lực qua kết quả thực tế.</p>
           <div class="facts">
@@ -148,10 +147,8 @@
         <div class="section-heading">
           <div>
             <p class="section-kicker">02 / EXPERIENCE</p>
-            <h2>Hành trình trải nghiệm.</h2>
+            <h2>Kinh nghiệm làm việc.</h2>
           </div>
-          <p class="section-aside">Những trải nghiệm giúp tôi rèn luyện tư duy dịch vụ, giao tiếp và khả năng tiếp cận
-            khách hàng.</p>
         </div>
         <div class="timeline">
           <article class="timeline-item">
@@ -172,7 +169,7 @@
             </div>
           </article>
           <article class="timeline-item">
-            <div class="timeline-date">04/2026 — 10/2026</div>
+            <div class="timeline-date">04/2026 — 11/2026</div>
             <div class="timeline-body">
               <div class="item-top">
                 <h3>Tư vấn tuyển sinh</h3><span class="tag">TƯ VẤN · CUSTOMER CARE</span>
@@ -195,7 +192,7 @@
               </div>
               <p class="company">AntgangsVietNam</p>
               <ul>
-                <li>Chủ động tìm kiếm và tiếp cận khách hàng mới thông qua Facebook.</li>
+                <li>Chăm sóc khách hàng cũ và chủ động tìm kiếm và tiếp cận khách hàng mới thông qua Facebook.</li>
                 <li>Tư vấn sản phẩm, giải đáp thắc mắc và hỗ trợ khách hàng lựa chọn phù hợp.</li>
                 <li>Tiếp nhận đơn hàng, theo dõi quá trình mua hàng và duy trì chăm sóc khách hàng hiện có.</li>
               </ul>
@@ -210,17 +207,21 @@
         <div class="section-heading">
           <div>
             <p class="section-kicker light-kicker">03 / TECHNICAL KNOWLEDGE</p>
-            <h2>Nói chuyện được<br>với cả hai phía.</h2>
+            <h2>Nói chuyện<br>với cả hai phía.</h2>
           </div>
           <p class="section-aside dark-aside">Tôi muốn trở thành cầu nối giữa nhu cầu của khách hàng và đội ngũ triển
             khai giải pháp công nghệ.</p>
         </div>
 
+
         <div class="capability-grid">
           <article class="capability">
             <span class="cap-number">01</span>
             <h3>Data & Systems</h3>
-            <p>Có kiến thức nền tảng về cơ sở dữ liệu, phần mềm và các hệ thống quản trị doanh nghiệp.</p>
+            <p>
+              Nền tảng Công nghệ thông tin, hiểu biết về phần mềm,
+              cơ sở dữ liệu và hệ thống quản trị doanh nghiệp.
+            </p>
             <div class="chips">
               <span>SQL</span>
               <span>MongoDB</span>
@@ -228,39 +229,69 @@
               <span>CRM</span>
               <span>Software</span>
               <span>API</span>
+              <span>SDLC</span>
             </div>
           </article>
 
           <article class="capability">
             <span class="cap-number">02</span>
             <h3>Sales & Consulting</h3>
-            <p>Tìm kiếm khách hàng tiềm năng, khai thác nhu cầu, tư vấn sản phẩm và theo dõi quá trình ra quyết định.
+            <p>
+              Tìm kiếm khách hàng, khai thác nhu cầu, tư vấn giải pháp,
+              xử lý từ chối và phát triển mối quan hệ khách hàng.
             </p>
             <div class="chips">
               <span>Lead Generation</span>
-              <span>Customer Prospecting</span>
-              <span>Needs Analysis</span>
+              <span>Analyst</span>
+              <span>Customer Prospecting / Outreach</span>
               <span>Consultative Selling</span>
-              <span>Negotiation</span>
-              <span>Sales Follow-up</span>
+              <!-- <span>Negotiation</span> -->
+              <span>Objection Handling</span>
+              <span>SaaS</span>
+              <span>Closing Deals</span>
               <span>Customer Care</span>
             </div>
           </article>
 
           <article class="capability">
             <span class="cap-number">03</span>
-            <h3>Tools & Collaboration</h3>
-            <p>Sử dụng các công cụ hỗ trợ quản lý công việc, xây dựng nội dung, phân tích và phối hợp nhóm.</p>
+            <h3>Sales Process & Strategy</h3>
+            <p>
+              Hiểu quy trình bán hàng, quản lý cơ hội kinh doanh
+              và phân tích hành trình chuyển đổi của khách hàng.
+            </p>
             <div class="chips">
-              <span>Git / GitHub</span>
-              <span>Canva</span>
-              <span>CapCut</span>
-              <span>Postman</span>
-              <span>Microsoft Office</span>
-              <span>Google Sheets</span>
+              <span>Sales Funnel</span>
+              <span>Sales Pipeline</span>
+              <span>Case Study Analysis</span>
+              <span>Lead Qualification</span>
+              <!-- <span>B2B Sales</span> -->
+              <span>CRM Management</span>
             </div>
           </article>
+
+          <article class="capability">
+            <span class="cap-number">04</span>
+            <h3>Tools & Collaboration</h3>
+            <p>
+              Sử dụng công cụ hỗ trợ quản lý công việc, xử lý dữ liệu,
+              xây dựng nội dung và phối hợp với đội ngũ.
+            </p>
+            <div class="chips">
+              <span>Git / GitHub</span>
+              <span>Postman</span>
+              <span>Microsoft Office</span>
+              <span>Google Workspace</span>
+              <span>Canva</span>
+              <span>CapCut</span>
+              <span>Data Management</span>
+              <span>Team Collaboration</span>
+              <span>AI Using</span>
+            </div>
+          </article>
+
         </div>
+
       </div>
     </section>
 
@@ -322,35 +353,176 @@
       </div>
     </section> -->
 
+
     <section class="section section-soft" id="contact">
       <div class="container contact-layout">
-        <div>
+
+        <!-- LEFT: INTRO -->
+        <div class="contact-intro">
           <p class="section-kicker">05 / CONTACT</p>
-          <h2>Cùng trao đổi về<br><span class="heading-muted">công nghệ và cơ hội.</span></h2>
-          <p class="contact-copy">Tôi sẵn sàng kết nối với nhà tuyển dụng, doanh nghiệp và những người đang làm việc
-            trong lĩnh vực công nghệ.</p>
+
+          <h2>
+            Cùng trao đổi về<br>
+            <span class="heading-muted">công nghệ và cơ hội.</span>
+          </h2>
+
+          <p class="contact-copy">
+            Tôi sẵn sàng kết nối với nhà tuyển dụng, doanh nghiệp
+            và những người đang làm việc trong lĩnh vực công nghệ.
+            Hãy liên hệ nếu chúng ta có cơ hội hợp tác hoặc cùng
+            chia sẻ những ý tưởng mới.
+          </p>
+
+          <div class="contact-status">
+            <span class="status-dot"></span>
+            Open to opportunities
+          </div>
+
+          <div class="contact-signature">
+            <span>LET'S CONNECT</span>
+            <strong>Đỗ Minh Đăng</strong>
+            <small>IT Sales · Technology · Business</small>
+          </div>
         </div>
-        <div class="contact-panel">
-          <a href="mailto:dmdang1203@gmail.com"><span>Email</span><strong>dmdang1203@gmail.com</strong><b>↗</b></a>
-          <a href="tel:0378483611"><span>Điện thoại</span><strong>0378 483 611</strong><b>↗</b></a>
-          <a href="https://www.tiktok.com/@itsdang.solutions" target="_blank"
-            rel="noreferrer"><span>Youtube</span><strong>https://www.youtube.com/@minhdang.solution</strong><b>↗</b></a>
-          <a href="https://www.youtube.com/@minhdang.solution" target="_blank"
-            rel="noreferrer"><span>Tiktok</span><strong>https://www.tiktok.com/@itsdang.solutions</strong><b>↗</b></a>
-          <a href="https://www.facebook.com/itsdang.solutions" target="_blank"
-            rel="noreferrer"><span>Facebook</span><strong>https://www.facebook.com/itsdang.solutions</strong><b>↗</b></a>
-          <a href="https://github.com/MinhDangxpress" target="_blank"
-            rel="noreferrer"><span>GitHub</span><strong>github.com/MinhDangxpress</strong><b>↗</b></a>
-          <div class="contact-location"><span>Địa điểm</span><strong>Hà Nội, Việt Nam</strong></div>
+
+
+        <!-- RIGHT: CONTACT CARD -->
+        <div class="contact-card">
+
+          <div class="contact-card-heading">
+            <span>GET IN TOUCH</span>
+            <span>AVAILABLE CHANNELS ↘</span>
+          </div>
+
+
+          <!-- EMAIL -->
+          <a class="contact-item" href="mailto:dmdang1203@gmail.com">
+
+            <div class="contact-icon gmail-icon">
+              <img src="https://www.gstatic.com/images/branding/product/1x/gmail_2020q4_32dp.png" alt="Gmail">
+            </div>
+
+            <div class="contact-detail">
+              <span>Email</span>
+              <strong>dmdang1203@gmail.com</strong>
+            </div>
+
+            <span class="contact-arrow">↗</span>
+          </a>
+
+
+          <!-- PHONE & ZALO -->
+          <div class="contact-item contact-phone-zalo">
+
+            <a href="https://zalo.me/0974274034" target="_blank" rel="noopener noreferrer"
+              class="contact-action zalo-action" aria-label="Nhắn tin qua Zalo">
+
+              <img src="assets/images/Zalo_icon.svg" alt="Zalo">
+            </a>
+            <div class="contact-detail">
+              <span>Điện thoại / Zalo</span>
+              <strong>0974 274 034</strong>
+            </div>
+            <div class="contact-actions">
+              <span class="contact-arrow">↗</span>
+              <!-- <a href="tel:0974274034" class="contact-action phone-action" aria-label="Gọi điện">
+                <i class="fa-solid fa-phone"></i>
+              </a> -->
+
+
+            </div>
+
+          </div>
+
+
+          <!-- YOUTUBE -->
+          <a class="contact-item" href="https://www.youtube.com/@minhdang.solution" target="_blank" rel="noreferrer">
+
+            <div class="contact-icon youtube-icon">
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+
+            <div class="contact-detail">
+              <span>YouTube</span>
+              <strong>minhdang.solution</strong>
+            </div>
+
+            <span class="contact-arrow">↗</span>
+          </a>
+
+
+          <!-- TIKTOK -->
+          <a class="contact-item" href="https://www.tiktok.com/@itsdang.solutions" target="_blank" rel="noreferrer">
+
+            <div class="contact-icon tiktok-icon">
+              <i class="fa-brands fa-tiktok"></i>
+            </div>
+
+            <div class="contact-detail">
+              <span>TikTok</span>
+              <strong>itsdang.solutions</strong>
+            </div>
+
+            <span class="contact-arrow">↗</span>
+          </a>
+
+
+          <!-- FACEBOOK -->
+          <a class="contact-item" href="https://www.facebook.com/itsdang.solutions" target="_blank" rel="noreferrer">
+
+            <div class="contact-icon facebook-icon">
+              <i class="fa-brands fa-facebook"></i>
+            </div>
+
+            <div class="contact-detail">
+              <span>Facebook</span>
+              <strong>itsdang.solutions</strong>
+            </div>
+
+            <span class="contact-arrow">↗</span>
+          </a>
+
+
+          <!-- GITHUB -->
+          <a class="contact-item" href="https://github.com/MinhDangxpress" target="_blank" rel="noreferrer">
+
+            <div class="contact-icon github-icon">
+              <i class="fa-brands fa-github"></i>
+            </div>
+
+            <div class="contact-detail">
+              <span>GitHub</span>
+              <strong>github.com/MinhDangxpress</strong>
+            </div>
+
+            <span class="contact-arrow">↗</span>
+          </a>
+
+
+          <!-- LOCATION -->
+          <div class="contact-location">
+
+            <div class="contact-icon location-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+
+            <div class="contact-detail">
+              <span>Location</span>
+              <strong>Hà Nội, Việt Nam</strong>
+            </div>
+
+          </div>
+
         </div>
       </div>
     </section>
+
   </main>
 
   <footer class="footer">
     <div class="container footer-inner"><a class="brand" href="#home"><span
           class="brand-mark">D.</span><span>itsdang<span class="muted">.solutions</span></span></a><span>© <span
-          id="year"></span> Đỗ Minh Đăng. Built with purpose.</span><a href="#home">Back to top ↑</a></div>
+          id="year"></span> Đỗ Minh Đăng.</span><a href="#home">Back to top ↑</a></div>
   </footer>
   <script src="script.js"></script>
 </body>
